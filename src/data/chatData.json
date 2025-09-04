@@ -1,0 +1,89 @@
+{
+  "results": [
+    {
+      "room": {
+        "name": "Product A",
+        "id": 12456,
+        "image_url": "https://images.pexels.com/photos/29094881/pexels-photo-29094881.jpeg",
+        "participant": [
+          {
+            "id": "admin@mail.com",
+            "name": "Admin",
+            "role": 0
+          },
+          {
+            "id": "agent@mail.com",
+            "name": "Agent A",
+            "role": 1
+          },
+          {
+            "id": "customer@mail.com",
+            "name": "king customer",
+            "role": 2
+          }
+        ]
+      },
+      "comments": [
+        {
+          "id": 885512,
+          "type": "text",
+          "message": "Selamat malam",
+          "sender": "customer@mail.com",
+          "role": 2
+        },
+        {
+          "id": 885513,
+          "type": "text",
+          "message": "Malam",
+          "sender": "agent@mail.com",
+          "role": 1
+        },
+        {
+          "id": 885514,
+          "type": "text",
+          "message": "Ada yang bisa saya bantu?",
+          "sender": "agent@mail.com",
+          "role": 1
+        },
+        {
+          "id": 885515,
+          "type": "text",
+          "message": "Saya ingin mengirimkan bukti pembayaran, karena diaplikasi selalu gagal",
+          "sender": "customer@mail.com",
+          "role": 2
+        },
+        {
+          "id": 885516,
+          "type": "text",
+          "message": "Baik, silahkan kirimkan lampiran bukti pembayarannya",
+          "sender": "agent@mail.com",
+          "role": 1
+        },
+        {
+          "id": 885517,
+          "type": "image",
+          "url": "https://images.pexels.com/photos/6964138/pexels-photo-6964138.jpeg",
+          "caption": "Bukti pembayaran transfer",
+          "sender": "customer@mail.com",
+          "role": 2
+        },
+        {
+          "id": 885518,
+          "type": "video",
+          "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+          "thumbnail": "https://picsum.photos/id/1005/200/100",
+          "sender": "agent@mail.com",
+          "role": 1
+        },
+        {
+          "id": 885519,
+          "type": "pdf",
+          "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+          "title": "Invoice Pembayaran",
+          "sender": "customer@mail.com",
+          "role": 2
+        }
+      ]
+    }
+  ]
+}

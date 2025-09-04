@@ -1,0 +1,140 @@
+/* Container chat */
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;   /* full tinggi layar */
+  width: 100vw;    /* full lebar layar */
+  margin: 0;
+  background: linear-gradient(
+  120deg, 
+  #00f2fe,  /* aqua neon */
+  #4facfe,  /* biru muda */
+  #ff6ec4   /* pink lembut */
+);
+  overflow: hidden;
+  position: relative;
+}
+
+/* Header */
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.chat-header h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  margin: 0;
+  white-space: nowrap;       
+  overflow: hidden;
+  text-overflow: ellipsis;   
+}
+
+/* Daftar pesan */
+.chat-messages {
+  flex: 1;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;     /* ✅ scroll khusus di sini */
+}
+
+/* Bubble dasar */
+.message {
+  padding: 10px 14px;
+  border-radius: 18px;
+  max-width: 70%;
+  font-size: 14px;
+  line-height: 1.4;
+  word-wrap: break-word;
+  position: relative;
+}
+
+/* Nama pengirim */
+.sender-name {
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 4px;
+  display: block;
+  color: #222;
+}
+
+/* Customer (biru, kiri) */
+.message.customer {
+  background-color: #007bff;
+  color: #fff;
+  align-self: flex-start;
+}
+
+/* Agent (hijau, kanan) */
+.message.agent {
+  background-color: #28a745;
+  color: #fff;
+  align-self: flex-end;
+}
+
+/* Admin (abu-abu, kiri) */
+.message.admin {
+  background-color: #6c757d;
+  color: #fff;
+  align-self: flex-start;
+}
+
+/* Pesan gambar/video/pdf */
+.message img,
+.message video {
+  max-width: 100%;
+  border-radius: 12px;
+  margin-top: 5px;
+  cursor: pointer;        /* ✅ kasih pointer kalau bisa di-zoom */
+  transition: transform 0.2s ease;
+}
+
+.message img:hover {
+  transform: scale(1.02); /* efek hover ringan */
+}
+
+/* Batas ukuran gambar dalam pesan */
+.message img {
+  max-width: 250px;
+  max-height: 250px;
+  width: auto;
+  height: auto;
+  border-radius: 12px;
+  margin-top: 5px;
+  object-fit: contain;
+}
+
+.message a {
+  color: #ffeb3b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.message a:hover {
+  text-decoration: underline;
+}
+
+/* Input box */
+.chat-input {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+  background: #fff;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  outline: none;
+}
