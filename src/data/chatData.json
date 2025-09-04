@@ -82,6 +82,13 @@
           "title": "Invoice Pembayaran",
           "sender": "customer@mail.com",
           "role": 2
+        },
+        {
+            "id": 885520,
+            "type": "text",
+            "message": "Mohon pastikan bukti pembayaran sesuai format ya.",
+            "sender": "admin@mail.com",
+            "role": 0
         }
       ]
     }

@@ -1,3 +1,5 @@
+import React from "react";
+
 export default function Message({ msg }) {
   const isAgent = msg.role === 1;
   const isCustomer = msg.role === 2;
@@ -11,7 +13,9 @@ export default function Message({ msg }) {
   `;
 
   return (
-    <div className={`flex ${isAgent ? "justify-end" : "justify-start"}`}>
+    <div className={`flex flex-col ${isAgent ? "items-end" : "items-start"}`}>
+      {isAdmin && <span className="text-xs text-gray-600 mb-1 italic">👑 Admin</span>}
+
       {msg.type === "text" && <div className={bubbleClass}>{msg.message}</div>}
 
       {msg.type === "image" && (
